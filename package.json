@@ -112,7 +112,7 @@
   ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/pmndrs/zustand/issues"
+    "url": "https://github.com/pmndrs/zustand/discussions/new?category=bug-report"
   },
   "homepage": "https://github.com/pmndrs/zustand",
   "packageManager": "pnpm@10.18.3",
